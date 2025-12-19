@@ -146,18 +146,18 @@ task_entry.place(x = 50, y = 70)
 task_label = ttk.Label(main, text = "Enter a task", font = ("Arial", "10"), width = 53,  anchor= "center")
 task_label.place(x = 50, y = 50)
 #--buttons--
-add_button = ttk.Button(main, text = "add task", command = lambda:add("", "Not complete", task_entry.get()))
+add_button = ttk.Button(main, text = "Add task", command = lambda:add("", "Not complete", task_entry.get()))
 add_button.place(x = 50, y = 100)
-remove_button = ttk.Button(main, text = "remove task", command = lambda:delete(False))
+remove_button = ttk.Button(main, text = "Remove task", command = lambda:delete(False))
 remove_button.place(x = 150, y = 100)
-edit_button = ttk.Button(main, text  = "edit task", command = lambda:edit())
+edit_button = ttk.Button(main, text  = "Edit task", command = lambda:edit())
 edit_button.place(x = 250, y = 100,)
-delete_all_button = ttk.Button(main, text = "delete all", command = lambda:delete(True))
+delete_all_button = ttk.Button(main, text = "Delete all", command = lambda:delete(True))
 delete_all_button.place(x = 350, y = 100)
-complete_button = ttk.Button(main, text = "Mark as complete", command = lambda:complete())
+complete_button = ttk.Button(main, text = "✅ Mark as complete", command = lambda:complete())
 complete_button.place(x = 50, y = 155)
-complete_label = ttk.Label(main, text = "*Click a task in the record, then press complete! Alternatively you may press edit or remove!", font = ("Arial", "10"))
-complete_label.place(x = 50, y = 180)
+complete_label = ttk.Label(main, text = "*Click a task in the record, then press complete! Alternatively you may press edit or remove!", font = ("Arial", "9"))
+complete_label.place(x = 50, y = 182)
 
 #--time widgets--
 time_label = ttk.Label(main, text = "Remind me at..", font = ("Arial", "12"))
@@ -190,12 +190,12 @@ table.heading("Date", text = "Date")
 table.heading("Time", text = "Time")
 table.place(x = 50, y = 200)
 #--progress bar---
-progress = ttk.Progressbar(main, length = 600)
-progress.place(x = 150, y = 480)
+progress = ttk.Progressbar(main, length = 690)
+progress.place(x = 110, y = 450)
 progress['value'] = 0
 value = progress['value']
 progress_label = ttk.Label(main, text = f'{value}%', font = ("Arial", "15"))
-progress_label.place(x = 100, y = 453)
+progress_label.place(x = 50, y = 445)
 #--loading the saved data or creating a new saved data--
 try:
     with open('tasks_data.json', 'r') as file:
@@ -216,4 +216,5 @@ main.mainloop()
 #Started in May 26, 2021 and finished in June 4, 2021
 #V.1.1 - June 4, 2021 - added the saving system
 #V.1.2 - June 16, 2021 - added the date entry again
+#V.1.2.1 - December 20, 2025 - cleaned up the GUI
 #Made by Anthony Gelenno l. Caliwag and Angel Eumer Crisson G. Burdeos
