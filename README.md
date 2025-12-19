@@ -1,10 +1,11 @@
 # Task-Scheduling-System
-This is a simple To-Do List app made with Python, Tkinter and with Plyer notifications to help keep track of tasks in an organized and stress-free way. It’s designed to feel straightforward and practical, without unnecessary complexity.
+This is a simple To-Do List app made with Python, Tkinter, Json and with Plyer notifications to help keep track of tasks in an organized and stress-free way. It’s designed to feel straightforward and practical, without unnecessary complexity.
 
 ✨ What this app is about
 - Add tasks, edit them, remove them, and mark them as complete. Each task can also have a date and time reminder, making it easier to stay on schedule ⏰
 - Each task will also be reminded with a system notification and will ensure that you are updated with your task
 - The app visually tracks progress too😄
+- Saves task so it after closing, it still saves upon opening again!
 
 📌 How to use
 - Enter task, enter time to be reminded at, and click add tasks!
